@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barron Country - Official Store</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for standard icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts for the specific typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ==================== HEADER ==================== -->
+    <div class="announcement-bar">
+        <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-tiktok"></i></a>
+        </div>
+        <div class="announcement-text">
+            <p>25% OFF STOREWIDE APPLIED AT CHECKOUT - ENDS JANUARY 1st</p>
+        </div>
+        <div class="empty-space"></div>
+    </div>
+
+    <header class="site-header">
+        <div class="header-left">
+            <button class="icon-btn"><i class="fas fa-search"></i></button>
+        </div>
+        <div class="header-center">
+            <a href="#" class="logo-text" onclick="showPage('home')">
+                <span class="logo-script">Barron</span><br>
+                <span class="logo-sans">Country</span>
+            </a>
+        </div>
+        <div class="header-right">
+            <button class="icon-btn"><i class="far fa-user"></i></button>
+            <button class="icon-btn cart-btn" id="cartBtn">
+                <i class="fas fa-shopping-bag"></i>
+                <span class="cart-count">0</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <ul>
+            <li><a href="#" onclick="showPage('men')">MEN</a></li>
+            <li><a href="#" onclick="showPage('women')">WOMEN</a></li>
+            <li><a href="#" onclick="showPage('home')">HATS</a></li>
+        </ul>
+    </nav>
+
+    <!-- ==================== PAGE CONTENT (Views) ==================== -->
+    
+    <!-- 1. HOME / MAIN COLLECTION VIEW -->
+    <main id="page-home" class="page-view active">
+        <div class="collection-page">
+            <div class="collection-header">
+                <h1>REALTREE X GET BIT COLLAB</h1>
+            </div>
+
+            <div class="collection-toolbar">
+                <button class="filter-btn">
+                    <i class="fas fa-sliders-h"></i> Filter <i class="fas fa-chevron-right" style="font-size: 10px; margin-left: 5px;"></i>
+                </button>
+                <span class="product-count">12 products</span>
+                <div class="sort-wrapper">
+                    <select class="sort-dropdown">
+                        <option value="featured">Featured</option>
+                        <option value="best-selling">Best selling</option>
+                        <option value="price-asc">Price, low to high</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="product-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <a href="#" class="product-image-link">
+                        <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?q=80&w=800&auto=format&fit=crop" alt="Women's Raw Edge Crop Hoodie">
+                    </a>
+                    <div class="product-info">
+                        <h2 class="product-title"><a href="#">WOMEN'S RAW EDGE CROP HOODIE</a></h2>
+                        <p class="product-price">$89.99</p>
+                    </div>
+                    <div class="product-thumbnails">
+                        <div class="thumbnail-img"><img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=100&auto=format&fit=crop" alt="Thumbnail"></div>
+                    </div>
+                </div>
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <a href="#" class="product-image-link">
+                        <img src="https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?q=80&w=800&auto=format&fit=crop" alt="Ladies Cuffed Fleece Sweatpants">
+                    </a>
+                    <div class="product-info">
+                        <h2 class="product-title"><a href="#">LADIES CUFFED FLEECE SWEATPANTS</a></h2>
+                        <p class="product-price">$89.99</p>
+                    </div>
+                    <div class="product-thumbnails">
+                        <div class="thumbnail-img"><img src="https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?q=80&w=100&auto=format&fit=crop" alt="Thumbnail"></div>
+                    </div>
+                </div>
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <a href="#" class="product-image-link">
+                        <img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?q=80&w=800&auto=format&fit=crop" alt="Unisex Oversized Camo Hoodie">
+                    </a>
+                    <div class="product-info">
+                        <h2 class="product-title"><a href="#">UNISEX OVERSIZED CAMO HOODIE</a></h2>
+                        <p class="product-price">$89.99</p>
+                    </div>
+                    <div class="product-thumbnails">
+                        <div class="thumbnail-img"><img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?q=80&w=100&auto=format&fit=crop" alt="Thumbnail"></div>
+                    </div>
+                </div>
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <a href="#" class="product-image-link">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=800&auto=format&fit=crop" alt="Camo Trucker Hat">
+                    </a>
+                    <div class="product-info">
+                        <h2 class="product-title"><a href="#">CAMO TRUCKER HAT</a></h2>
+                        <p class="product-price">$34.99</p>
+                    </div>
+                </div>
+                <!-- Product 5 -->
+                <div class="product-card">
+                    <a href="#" class="product-image-link">
+                        <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=800&auto=format&fit=crop" alt="Get Bit Collab Hat">
+                    </a>
+                    <div class="product-info">
+                        <h2 class="product-title"><a href="#">GET BIT COLLAB HAT</a></h2>
+                        <p class="product-price">$34.99</p>
+                    </div>
+                </div>
+                <!-- Product 6 -->
+                <div class="product-card">
+                    <a href="#" class="product-image-link">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=800&auto=format&fit=crop" alt="Performance Fishing Tee">
+                    </a>
+                    <div class="product-info">
+                        <h2 class="product-title"><a href="#">PERFORMANCE FISHING TEE</a></h2>
+                        <p class="product-price">$45.00</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- 2. MEN'S COLLECTION VIEW (Hidden by default) -->
+    <main id="page-men" class="page-view">
+        <div class="collection-page">
+            <div class="collection-header">
+                <h1>MEN'S COLLECTION</h1>
+            </div>
+            <div class="product-grid">
+                <div class="product-card">
+                    <a href="#" class="product-image-link">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=800&auto=format&fit=crop" alt="Men's Hoodie">
+                    </a>
+                    <div class="product-info">
+                        <h2 class="product-title"><a href="#">MEN'S CAMO HOODIE</a></h2>
+                        <p class="product-price">$89.99</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <a href="#" class="product-image-link">
+                        <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=800&auto=format&fit=crop" alt="Men's Hat">
+                    </a>
+                    <div class="product-info">
+                        <h2 class="product-title"><a href="#">MEN'S TRUCKER HAT</a></h2>
+                        <p class="product-price">$34.99</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- 3. WOMEN'S COLLECTION VIEW (Hidden by default) -->
+    <main id="page-women" class="page-view">
+        <div class="collection-page">
+            <div class="collection-header">
+                <h1>WOMEN'S COLLECTION</h1>
+            </div>
+            <div class="product-grid">
+                <div class="product-card">
+                    <a href="#" class="product-image-link">
+                        <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?q=80&w=800&auto=format&fit=crop" alt="Women's Crop Hoodie">
+                    </a>
+                    <div class="product-info">
+                        <h2 class="product-title"><a href="#">WOMEN'S CROP HOODIE</a></h2>
+                        <p class="product-price">$89.99</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <a href="#" class="product-image-link">
+                        <img src="https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?q=80&w=800&auto=format&fit=crop" alt="Women's Sweatpants">
+                    </a>
+                    <div class="product-info">
+                        <h2 class="product-title"><a href="#">WOMEN'S FLEECE SWEATPANTS</a></h2>
+                        <p class="product-price">$89.99</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="site-footer">
+        <div class="footer-top">
+            <div class="footer-col">
+                <h3>SHOP</h3>
+                <ul class="footer-links">
+                    <li><a href="#" onclick="showPage('men')">Men</a></li>
+                    <li><a href="#" onclick="showPage('women')">Women</a></li>
+                    <li><a href="#" onclick="showPage('home')">Hats</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Quick links</h3>
+                <ul class="footer-links">
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Search</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Holiday Shipping</a></li>
+                </ul>
+            </div>
+            <div class="footer-col newsletter-col">
+                <h3>Newsletter</h3>
+                <p>Sign up for exclusive offers, original stories, events and more.</p>
+                <form class="newsletter-form" onsubmit="event.preventDefault();">
+                    <input type="email" placeholder="Your email" required>
+                    <button type="submit">SUBSCRIBE</button>
+                </form>
+                <div class="footer-socials">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="footer-left">
+                <div class="powered-by">
+                    <span>POWERED BY</span>
+                    <strong>PINPOINT</strong>
+                    <span class="merch">merchandising</span>
+                </div>
+                <p class="copyright">&copy; 2026 Barron Country.</p>
+            </div>
+            <div class="footer-right payment-icons">
+                <div class="pay-icon amex">AM<br>EX</div>
+                <div class="pay-icon apple"><i class="fab fa-apple"></i> Pay</div>
+                <div class="pay-icon diners">DINERS<br>CLUB</div>
+                <div class="pay-icon discover">DISCOVER</div>
+                <div class="pay-icon gpay">G Pay</div>
+                <div class="pay-icon jcb">JCB</div>
+                <div class="pay-icon mastercard"><i class="fab fa-cc-mastercard"></i></div>
+                <div class="pay-icon paypal"><i class="fab fa-paypal"></i></div>
+                <div class="pay-icon shop">shop</div>
+                <div class="pay-icon unionpay">UnionPay<br>银联</div>
+                <div class="pay-icon visa"><i class="fab fa-cc-visa"></i></div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== JAVASCRIPT ==================== -->
+    <script>
+        // --- 1. Multi-Page Navigation Logic ---
+        function showPage(pageId) {
+            // Hide all pages
+            document.querySelectorAll('.page-view').forEach(page => {
+                page.classList.remove('active');
+            });
+            // Show the selected page
+            document.getElementById('page-' + pageId).classList.add('active');
+            // Scroll to top
+            window.scrollTo(0, 0);
+        }
+
+        // --- 2. Cart Counter Logic ---
+        document.addEventListener('DOMContentLoaded', () => {
+            const cartBtn = document.getElementById('cartBtn');
+            const cartCountEl = document.querySelector('.cart-count');
+            let cartCount = 0;
+
+            if (cartBtn) {
+                cartBtn.addEventListener('click', () => {
+                    cartCount++;
+                    cartCountEl.textContent = cartCount;
+                    
+                    // Animation
+                    cartBtn.style.transform = 'scale(1.2)';
+                    setTimeout(() => { cartBtn.style.transform = 'scale(1)'; }, 200);
+                });
+            }
+
+            // --- 3. Thumbnail Hover Effect ---
+            const thumbnails = document.querySelectorAll('.thumbnail-img');
+            thumbnails.forEach(thumb => {
+                thumb.addEventListener('mouseenter', function() {
+                    this.style.borderColor = '#111';
+                });
+                thumb.addEventListener('mouseleave', function() {
+                    this.style.borderColor = '#e5e5e5';
+                });
+            });
+        });
+    </script>
+</body>
+</html>
